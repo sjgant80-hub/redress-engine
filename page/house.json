@@ -1,0 +1,74 @@
+{
+ "name": "The Redress Engine",
+ "title": "The Redress Engine · know your rights, use them today",
+ "description": "Pick what happened. Get the exact UK law, a calm letter that cites it, your deadline, and free experts who will help.",
+ "eyebrow": "The Redress Engine · UK rights",
+ "h1": "Know your rights. <em>Use them today.</em>",
+ "sub": "Pick what happened. Get the exact UK law, a calm letter that cites it, your deadline, and 7 places that help for free.",
+ "button": "Pick what happened",
+ "go": "#glass-wrap",
+ "claim": "The law is on your side. <b>Now it is in your words.</b>",
+ "use": "Pick one, or say it <b>in your own words.</b>",
+ "stats": [
+  {
+   "n": "8",
+   "lab": "real UK laws, each one <b>named in your letter</b>.",
+   "src": "kernel/redress.mjs",
+   "what": "the laws"
+  },
+  {
+   "n": "7",
+   "lab": "free expert services, and <b>every answer gives you one</b>.",
+   "src": "kernel/redress.mjs",
+   "what": "who they are"
+  },
+  {
+   "n": "21",
+   "lab": "tests guard the rights and the dates.",
+   "src": "test/redress.test.mjs",
+   "what": "the tests"
+  }
+ ],
+ "glass": [
+  "id=\"scenarios\"",
+  "id=\"aiSetup\"",
+  "id=\"result\"",
+  "id=\"letterCard\""
+ ],
+ "titles": {},
+ "css": ".legacy .hidden,.hidden{display:none!important}",
+ "steps": [
+  "Pick what happened, or describe it.",
+  "Read your right and your deadline.",
+  "Make the letter, copy it and send it.",
+  "No answer? The free experts are one press away."
+ ],
+ "stack": [
+  {
+   "name": "What happened",
+   "line": "Matches your story to the right that fits."
+  },
+  {
+   "name": "The law",
+   "line": "The exact Act and section, never a guess."
+  },
+  {
+   "name": "The letter",
+   "line": "Calm, short, and it cites the law."
+  },
+  {
+   "name": "The clock",
+   "line": "Works out the date they must answer by."
+  },
+  {
+   "name": "Free help",
+   "line": "Citizens Advice and six more, matched to your problem."
+  }
+ ],
+ "record": [
+  "<b>It covers 5 situations:</b> benefits, your data, deleting your data, reasonable adjustments, and subscriptions.",
+  "<b>It is a self-help guide to UK law.</b> For advice on your own case, use the free experts it gives you.",
+  "<b>More situations</b> are <span class=\"wait\">in build</span>.",
+  "<b>Your words stay on your device.</b> The AI helper is optional and uses your own key."
+ ]
+}
